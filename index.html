@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Home | Book_A_Taxi</title>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">🚕 Book_<span>A</span>_Taxi</a>
+      <nav class="nav">
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-list">
+          <li><a href="index.html" data-nav="home">Home</a></li>
+          <li><a href="about.html" data-nav="about">About</a></li>
+          <li><a href="services.html" data-nav="services">Services</a></li>
+          <li><a href="book.html" data-nav="book">Book Ride</a></li>
+          <li><a href="contact.html" data-nav="contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+
+<section class="hero">
+  <div class="hero-copy">
+    <h1>Ride anywhere, anytime</h1>
+    <p>Reliable taxis, transparent pricing, and fast pickups—Book_A_Taxi gets you there.</p>
+    <a class="btn primary" href="book.html">Book a Ride</a>
+  </div>
+  <div class="hero-card">
+    <h2>Quick Quote</h2>
+    <form id="quick-quote" novalidate>
+      <label>Pickup
+        <input name="pickup" type="text" placeholder="e.g., 123 Main St" required>
+      </label>
+      <label>Drop-off
+        <input name="dropoff" type="text" placeholder="e.g., Airport Terminal B" required>
+      </label>
+      <label>Distance (mi) <small class="muted">(optional)</small>
+        <input name="distance" type="number" step="0.1" min="0.1" placeholder="e.g., 5">
+      </label>
+      <label>Service
+        <select name="service" required>
+          <option value="">Choose a service</option>
+          <option value="standard">Standard</option>
+          <option value="premium">Premium</option>
+          <option value="xl">XL (6-seater)</option>
+          <option value="courier">Courier</option>
+        </select>
+      </label>
+      <button class="btn" type="submit">Get Quote</button>
+      <p class="form-msg" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section class="features">
+  <div class="feature">
+    <h3>Instant Booking</h3>
+    <p>Reserve a ride in seconds with our streamlined form.</p>
+  </div>
+  <div class="feature">
+    <h3>Upfront Pricing</h3>
+    <p>No surprises—see your fare estimate before you ride.</p>
+  </div>
+  <div class="feature">
+    <h3>24/7 Support</h3>
+    <p>We’re here around the clock if you need a hand.</p>
+  </div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Book_A_Taxi · All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

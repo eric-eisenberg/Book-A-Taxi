@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact | Book_A_Taxi</title>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">🚕 Book_<span>A</span>_Taxi</a>
+      <nav class="nav">
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-list">
+          <li><a href="index.html" data-nav="home">Home</a></li>
+          <li><a href="about.html" data-nav="about">About</a></li>
+          <li><a href="services.html" data-nav="services">Services</a></li>
+          <li><a href="book.html" data-nav="book">Book Ride</a></li>
+          <li><a href="contact.html" data-nav="contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+
+<section class="page-header">
+  <h1>Contact Us</h1>
+  <p>Questions or feedback? We’d love to hear from you.</p>
+</section>
+
+<section class="contact-grid">
+  <form id="contact-form" class="card" novalidate>
+    <label>Name
+      <input type="text" name="name" required placeholder="Your name">
+    </label>
+    <label>Email
+      <input type="email" name="email" required placeholder="you@example.com">
+    </label>
+    <label>Message
+      <textarea name="message" rows="5" required placeholder="Tell us what's up"></textarea>
+    </label>
+    <button class="btn" type="submit">Send Message</button>
+    <p class="form-msg" aria-live="polite"></p>
+  </form>
+
+  <div class="card">
+    <h2>Support</h2>
+    <p>Email: support@bookataxi.example</p>
+    <p>Phone: +1 (555) 123-4567</p>
+    <p>Hours: 24/7</p>
+  </div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Book_A_Taxi · All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
